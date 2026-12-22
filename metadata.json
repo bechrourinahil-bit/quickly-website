@@ -1,0 +1,6 @@
+{
+  "name": "QUICKLY",
+  "description": "Everything you need. One place. Plateforme regroupant 26 outils gratuits, rapides et sans API pour les réseaux sociaux, documents, productivité, calculs et création.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

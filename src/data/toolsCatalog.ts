@@ -1,0 +1,302 @@
+import { CategoryMeta, ToolMeta, CategoryId, ToolId } from '../types/tools';
+
+export const CATEGORIES: CategoryMeta[] = [
+  {
+    id: 'social',
+    name: 'Réseaux sociaux',
+    description: 'Contenus, bios, hashtags et optimisation pour Instagram, TikTok, X et LinkedIn.',
+    iconName: 'Share2',
+  },
+  {
+    id: 'documents',
+    name: 'CV et documents',
+    description: 'CV, lettres structurées et listes prêtes à exporter.',
+    iconName: 'FileText',
+  },
+  {
+    id: 'productivity',
+    name: 'Productivité',
+    description: 'Organisation quotidienne, tâches, courses, agenda, temps et objectifs.',
+    iconName: 'CheckSquare',
+  },
+  {
+    id: 'calculations',
+    name: 'Calculs',
+    description: 'Calculs instantanés, pourcentages, conversions d’unités, durées et budget.',
+    iconName: 'Calculator',
+  },
+  {
+    id: 'creation',
+    name: 'Création',
+    description: 'Identité de marque, slogans, palettes de couleurs, HEX et mots de passe.',
+    iconName: 'Palette',
+  },
+];
+
+export const TOOLS_CATALOG: ToolMeta[] = [
+  // 1. RÉSEAUX SOCIAUX
+  {
+    id: 'bio-generator',
+    name: 'Générateur de biographies',
+    shortDesc: 'Bios percutantes adaptées à chaque plateforme.',
+    description: 'Crée des biographies courtes, claires et adaptées à Instagram, TikTok, LinkedIn, X ou YouTube selon ton ton et ton activité.',
+    categoryId: 'social',
+    iconName: 'UserCircle2',
+    keywords: ['bio', 'biographie', 'profil', 'instagram', 'tiktok', 'linkedin', 'twitter', 'x', 'reseaux'],
+    popular: true,
+  },
+  {
+    id: 'username-generator',
+    name: 'Générateur de noms de comptes',
+    shortDesc: 'Pseudos et @handles originaux et lisibles.',
+    description: 'Trouve un nom d’utilisateur disponible et mémorable pour tes réseaux sociaux, chaîne ou projet créatif.',
+    categoryId: 'social',
+    iconName: 'AtSign',
+    keywords: ['pseudo', 'username', 'handle', 'compte', 'nom', 'instagram', 'tiktok', 'gaming'],
+  },
+  {
+    id: 'hashtag-generator',
+    name: 'Générateur de hashtags',
+    shortDesc: 'Sélection équilibrée pour booster ta portée.',
+    description: 'Génère des combinaisons structurées de hashtags (large portée, niche et communauté) à copier en un clic.',
+    categoryId: 'social',
+    iconName: 'Hash',
+    keywords: ['hashtag', 'tag', 'portee', 'instagram', 'tiktok', 'linkedin', 'visibilite'],
+  },
+  {
+    id: 'tiktok-ideas',
+    name: 'Générateur d’idées TikTok',
+    shortDesc: 'Concepts avec accroche, structure et CTA.',
+    description: 'Ne manque plus jamais d’inspiration grâce à des scripts rapides structurés en accroche, développement et appel à l’action.',
+    categoryId: 'social',
+    iconName: 'Clapperboard',
+    keywords: ['tiktok', 'reel', 'shorts', 'idee', 'video', 'script', 'hook', 'viral'],
+    isNew: true,
+  },
+  {
+    id: 'caption-generator',
+    name: 'Générateur de descriptions',
+    shortDesc: 'Légendes prêtes à publier avec CTA.',
+    description: 'Rédige des descriptions engageantes pour tes publications, carrousels ou vidéos avec une mise en page aérée.',
+    categoryId: 'social',
+    iconName: 'MessageSquareText',
+    keywords: ['description', 'legende', 'caption', 'post', 'publication', 'instagram', 'linkedin'],
+  },
+  {
+    id: 'character-counter',
+    name: 'Compteur de caractères',
+    shortDesc: 'Analyse texte et limites des plateformes.',
+    description: 'Mesure en temps réel caractères, mots, phrases, temps de lecture et respect des limites X, Instagram, TikTok, LinkedIn et SEO.',
+    categoryId: 'social',
+    iconName: 'AlignLeft',
+    keywords: ['compteur', 'caractere', 'mot', 'texte', 'limite', 'twitter', 'seo', 'longueur'],
+    popular: true,
+  },
+
+  // 2. DOCUMENTS
+  {
+    id: 'cv-builder',
+    name: 'Créateur de CV',
+    shortDesc: 'CV professionnel épuré avec export PDF.',
+    description: 'Construis un CV structuré avec aperçu A4 en temps réel, sauvegarde automatique locale et impression directe en PDF.',
+    categoryId: 'documents',
+    iconName: 'Briefcase',
+    keywords: ['cv', 'curriculum', 'resume', 'emploi', 'pdf', 'candidature', 'carriere'],
+    popular: true,
+    isNew: true,
+  },
+  {
+    id: 'cover-letter',
+    name: 'Créateur de lettres de motivation',
+    shortDesc: 'Lettre claire et adaptée au poste visé.',
+    description: 'Génère une lettre de motivation française structurée, personnalisable et directement imprimable ou copiable.',
+    categoryId: 'documents',
+    iconName: 'MailOpen',
+    keywords: ['lettre', 'motivation', 'emploi', 'candidature', 'recrutement', 'entretien'],
+  },
+  {
+    id: 'business-letter',
+    name: 'Générateur de lettres professionnelles',
+    shortDesc: 'Modèles formels prêts à envoyer.',
+    description: 'Prépare rapidement un courrier formel : résiliation, réclamation, congé, relance facture, attestation ou remerciement.',
+    categoryId: 'documents',
+    iconName: 'FileSignature',
+    keywords: ['lettre', 'professionnel', 'resiliation', 'reclamation', 'courrier', 'relance', 'conge'],
+  },
+  {
+    id: 'list-generator',
+    name: 'Générateur de listes',
+    shortDesc: 'Checklists prêtes à l’emploi et exportables.',
+    description: 'Crée des checklists interactives à partir de modèles ou de ton texte libre, puis exporte en Markdown, texte ou CSV.',
+    categoryId: 'documents',
+    iconName: 'ListChecks',
+    keywords: ['liste', 'checklist', 'voyage', 'demenagement', 'markdown', 'export', 'organisation'],
+  },
+
+  // 3. PRODUCTIVITÉ
+  {
+    id: 'task-manager',
+    name: 'Gestionnaire de tâches',
+    shortDesc: 'Suivi clair avec priorités et échéances.',
+    description: 'Organise tes tâches quotidiennes par priorité et catégorie, filtre tes avancées et garde tout sauvegardé localement.',
+    categoryId: 'productivity',
+    iconName: 'CheckSquare',
+    keywords: ['tache', 'todo', 'priorite', 'productivite', 'planning', 'echeance', 'travail'],
+    popular: true,
+  },
+  {
+    id: 'shopping-list',
+    name: 'Liste de courses',
+    shortDesc: 'Articles regroupés par rayon avec quantités.',
+    description: 'Planifie tes achats par rayon, coche les articles en magasin et partage ou copie la liste en un instant.',
+    categoryId: 'productivity',
+    iconName: 'ShoppingCart',
+    keywords: ['courses', 'achat', 'supermarche', 'rayon', 'liste', 'maison', 'epicerie'],
+  },
+  {
+    id: 'calendar',
+    name: 'Calendrier',
+    shortDesc: 'Vue mensuelle et gestion d’événements.',
+    description: 'Visualise ton mois, ajoute tes rendez-vous et rappels par date avec sauvegarde locale persistante.',
+    categoryId: 'productivity',
+    iconName: 'CalendarDays',
+    keywords: ['calendrier', 'agenda', 'date', 'evenement', 'rdv', 'planning', 'mois'],
+  },
+  {
+    id: 'stopwatch',
+    name: 'Chronomètre',
+    shortDesc: 'Précision au centième avec tours intermédiaires.',
+    description: 'Mesure tes temps avec exactitude, enregistre tes tours intermédiaires et compare tes meilleures performances.',
+    categoryId: 'productivity',
+    iconName: 'Timer',
+    keywords: ['chronometre', 'chrono', 'temps', 'lap', 'tour', 'sport', 'mesure'],
+  },
+  {
+    id: 'timer',
+    name: 'Minuteur',
+    shortDesc: 'Compte à rebours et presets Pomodoro.',
+    description: 'Lance des sessions chronométrées avec préréglages rapides (1 à 45 min), anneau visuel et alerte sonore discrète.',
+    categoryId: 'productivity',
+    iconName: 'Hourglass',
+    keywords: ['minuteur', 'compte a rebours', 'pomodoro', 'focus', 'alarme', 'temps'],
+    isNew: true,
+  },
+  {
+    id: 'goal-tracker',
+    name: 'Gestionnaire d’objectifs',
+    shortDesc: 'Progression chiffrée et étapes concrètes.',
+    description: 'Suis tes objectifs personnels ou professionnels avec cibles mesurables, sous-étapes cochables et pourcentage d’avancement.',
+    categoryId: 'productivity',
+    iconName: 'Target',
+    keywords: ['objectif', 'but', 'progression', 'habitude', 'suivi', 'projet', 'etape'],
+  },
+
+  // 4. CALCULS
+  {
+    id: 'calculator',
+    name: 'Calculatrice',
+    shortDesc: 'Opérations rapides, clavier et historique.',
+    description: 'Une calculatrice fluide avec support clavier, fonctions courantes (%, √, puissances, parenthèses) et historique réutilisable.',
+    categoryId: 'calculations',
+    iconName: 'Calculator',
+    keywords: ['calculatrice', 'calcul', 'math', 'operation', 'historique', 'pourcentage'],
+  },
+  {
+    id: 'percentage-calc',
+    name: 'Calculateur de pourcentages',
+    shortDesc: 'Part, variation, remise et TVA en direct.',
+    description: 'Effectue instantanément tous les calculs de pourcentages courants : proportion, évolution, majoration ou remise.',
+    categoryId: 'calculations',
+    iconName: 'Percent',
+    keywords: ['pourcentage', 'tva', 'remise', 'reduction', 'variation', 'evolution', 'part'],
+    popular: true,
+  },
+  {
+    id: 'unit-converter',
+    name: 'Convertisseur d’unités',
+    shortDesc: 'Longueur, poids, température, volume, données.',
+    description: 'Convertis immédiatement entre unités métriques, impériales et numériques avec tableau d’équivalences complet.',
+    categoryId: 'calculations',
+    iconName: 'ArrowLeftRight',
+    keywords: ['convertisseur', 'unite', 'km', 'mile', 'kg', 'celsius', 'fahrenheit', 'octet', 'litre'],
+  },
+  {
+    id: 'time-calculator',
+    name: 'Calculateur de temps',
+    shortDesc: 'Durée, addition et conversion d’heures.',
+    description: 'Calcule la durée entre deux horaires, additionne ou soustrais des temps et convertis secondes, minutes, heures et jours.',
+    categoryId: 'calculations',
+    iconName: 'Clock',
+    keywords: ['temps', 'duree', 'heure', 'minute', 'horaire', 'travail', 'conversion'],
+  },
+  {
+    id: 'budget-calculator',
+    name: 'Calculateur de budget',
+    shortDesc: 'Solde mensuel, épargne et règle 50/30/20.',
+    description: 'Visualise clairement tes revenus, charges fixes et dépenses variables avec calcul automatique du solde et taux d’épargne.',
+    categoryId: 'calculations',
+    iconName: 'Wallet',
+    keywords: ['budget', 'argent', 'finance', 'epargne', 'depense', 'revenu', 'mensuel', '50/30/20'],
+    isNew: true,
+  },
+
+  // 5. CRÉATION
+  {
+    id: 'brand-name-generator',
+    name: 'Générateur de noms de marque',
+    shortDesc: 'Idées de marques et domaines associés.',
+    description: 'Combine racines, sonorités et styles selon ton secteur pour générer des noms de marque originaux avec suggestions de domaine.',
+    categoryId: 'creation',
+    iconName: 'Compass',
+    keywords: ['marque', 'nom', 'entreprise', 'startup', 'brand', 'domaine', 'projet'],
+  },
+  {
+    id: 'slogan-generator',
+    name: 'Générateur de slogans',
+    shortDesc: 'Accroches courtes selon ton positionnement.',
+    description: 'Génère des slogans mémorables et percutants adaptés à ton nom, ton activité et le ton souhaité.',
+    categoryId: 'creation',
+    iconName: 'Quote',
+    keywords: ['slogan', 'accroche', 'tagline', 'marketing', 'marque', 'devise'],
+  },
+  {
+    id: 'color-palette',
+    name: 'Palette de couleurs',
+    shortDesc: 'Harmonies HSL verrouillables et export CSS.',
+    description: 'Compose des palettes harmonieuses (analogues, complémentaires, triadiques, pastel), verrouille tes teintes et exporte en CSS ou JSON.',
+    categoryId: 'creation',
+    iconName: 'Palette',
+    keywords: ['palette', 'couleur', 'design', 'harmonie', 'hex', 'css', 'tailwind'],
+    popular: true,
+  },
+  {
+    id: 'hex-generator',
+    name: 'Générateur de codes HEX',
+    shortDesc: 'Conversion HEX, RGB, HSL et contraste WCAG.',
+    description: 'Explore des couleurs précises, convertis instantanément leurs formats et vérifie la lisibilité WCAG sur fond clair ou sombre.',
+    categoryId: 'creation',
+    iconName: 'Pipette',
+    keywords: ['hex', 'rgb', 'hsl', 'couleur', 'contraste', 'wcag', 'code'],
+  },
+  {
+    id: 'password-generator',
+    name: 'Générateur de mots de passe',
+    shortDesc: 'Sécurité cryptographique locale et entropie.',
+    description: 'Génère localement des mots de passe robustes ou phrases secrètes via l’API crypto du navigateur avec mesure réelle d’entropie.',
+    categoryId: 'creation',
+    iconName: 'ShieldCheck',
+    keywords: ['mot de passe', 'password', 'securite', 'aleatoire', 'entropie', 'crypto'],
+  },
+];
+
+export function getCategoryById(id: CategoryId): CategoryMeta | undefined {
+  return CATEGORIES.find((c) => c.id === id);
+}
+
+export function getToolById(id: ToolId): ToolMeta | undefined {
+  return TOOLS_CATALOG.find((t) => t.id === id);
+}
+
+export function getToolsByCategory(id: CategoryId): ToolMeta[] {
+  return TOOLS_CATALOG.filter((t) => t.categoryId === id);
+}
